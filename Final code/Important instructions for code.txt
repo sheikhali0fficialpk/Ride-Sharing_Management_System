@@ -1,0 +1,65 @@
+Ride-Sharing Management System Mini-Uber        .
+                                                .
+This is a C++ console-based ride-sharing system (like Mini-Uber) that manages drivers, riders, and rides. Data is saved in CSV files so it persists between runs.
+
+						
+
+.....................................................................................................................................................................................
+
+				....................
+				.Login Credentials:.
+				....................	Admin Access:
+									..............................
+										Username: admin
+
+										Password: 123
+									..............................
+										Username: aalyan
+
+										Password: 123
+									...............................
+										Username: Ali
+
+										Password: 123
+									...............................
+
+.....................................................................................................................................................................................
+
+Test Users:
+			Riders: 1, 2, 3, 4 no passwords needed
+
+			Drivers: 1, 2, 3, 4, 5
+
+Main Features:
+
+Admin Panel: View reports, add users, run algorithm tests
+
+Rider Menu: Book rides, view bookings, cancel rides
+
+Driver Menu: Complete rides, check earnings, toggle availability
+
+										
+.......................................................................................................................................................................................
+
+										Key Algorithms & Big-O Notation:
+							Fast Operations (O(1)):
+							Finding driver/rider by ID → Hash Map lookup
+
+							Adding new rides → Hash Map insertion
+
+							Medium Operations (O(log N)):
+							Searching sorted driver names → Binary Search
+
+							Slow Operations (O(N)):
+							Finding driver by name → Linear Search
+
+							Matching available drivers → Linear scan
+
+							Saving/loading files → Sequential I/O
+
+							Sorting Algorithms:
+							Bubble Sort: O(N²) → Slow for large data
+
+							Quick Sort: O(N log N) → Much faster
+
+.........................................................................................................................................................................................

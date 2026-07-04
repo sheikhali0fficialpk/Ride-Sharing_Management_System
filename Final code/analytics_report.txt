@@ -1,0 +1,15 @@
+=== Mini-Uber Analytics Report ===
+
+Total Completed Rides: 0
+Total Cancelled Rides: 0
+Total Pending Rides: 0
+Most Active Driver: N/A
+
+Earnings per Driver:
+Muhammad Ali (1): $0.00
+Khan  (2): $0.00
+Haider (3): $0.00
+Aan (4): $0.00
+Aalyan (5): $0.00
+
+Top Rider: N/A
